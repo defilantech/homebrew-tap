@@ -5,21 +5,21 @@
 class Infercost < Formula
   desc "Kubernetes-native cost intelligence for on-premises AI inference"
   homepage "https://infercost.ai"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/defilantech/infercost/releases/download/v0.6.0/infercost_0.6.0_darwin_amd64.tar.gz"
-      sha256 "5b6bbe6c78e0b6c258da2bbae997753a8997d7c6ade819b83e5717b79580522b"
+      url "https://github.com/defilantech/infercost/releases/download/v0.7.0/infercost_0.7.0_darwin_amd64.tar.gz"
+      sha256 "6615a1a598a70f5a83ef43e60bda98608bd17b49904c2adfa368d0c38e5eaad9"
 
       define_method(:install) do
         bin.install "infercost"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/defilantech/infercost/releases/download/v0.6.0/infercost_0.6.0_darwin_arm64.tar.gz"
-      sha256 "a33e442b2bb4d158a84aef78f1c3e2791b31f9b3847a866f1facd628cab99407"
+      url "https://github.com/defilantech/infercost/releases/download/v0.7.0/infercost_0.7.0_darwin_arm64.tar.gz"
+      sha256 "a6556e5fd2f29b81d2a428e580ce6d9bbd83356976a39adf73fd9cedd7de9e7b"
 
       define_method(:install) do
         bin.install "infercost"
@@ -29,15 +29,15 @@ class Infercost < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/defilantech/infercost/releases/download/v0.6.0/infercost_0.6.0_linux_amd64.tar.gz"
-      sha256 "874d29ab0540ac89f19c89af1c84f3d173ae7513d78c06df37ff23c7d27c6056"
+      url "https://github.com/defilantech/infercost/releases/download/v0.7.0/infercost_0.7.0_linux_amd64.tar.gz"
+      sha256 "600e2cf31e604ca1c0052ecb904aba4eadc7260822e4628a8d5a1a95dc8f3a05"
       define_method(:install) do
         bin.install "infercost"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/defilantech/infercost/releases/download/v0.6.0/infercost_0.6.0_linux_arm64.tar.gz"
-      sha256 "791283c9cf831457bd5bbaefc9b628b1b3d6cebfb5382028b3282c2a947a291a"
+      url "https://github.com/defilantech/infercost/releases/download/v0.7.0/infercost_0.7.0_linux_arm64.tar.gz"
+      sha256 "d74f9e8493e7997a8fc3fb802e0565b8f3ecf2125aa01fa480114d9685082610"
       define_method(:install) do
         bin.install "infercost"
       end
