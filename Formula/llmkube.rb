@@ -1,28 +1,28 @@
 class Llmkube < Formula
   desc "GPU-accelerated Kubernetes operator for local LLM inference"
   homepage "https://github.com/defilantech/LLMKube"
-  version "0.11.3"
+  version "0.11.4"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.3/LLMKube_0.11.3_darwin_arm64.tar.gz"
-      sha256 "e7dba55ec0e5912a3204e77ec31372ad0f2ce31112e842f2b6c4e950c4d20afc"
+      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.4/LLMKube_0.11.4_darwin_arm64.tar.gz"
+      sha256 "37a7c34ad8ca342e1b5447266eea309d5ea87fb5e9463e082e7a67ce1e79f1b7"
     end
     on_intel do
-      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.3/LLMKube_0.11.3_darwin_amd64.tar.gz"
-      sha256 "88087c6900a83fbbbe77de7c2337e4736c4d317fd1eaa5691577725f7d92120c"
+      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.4/LLMKube_0.11.4_darwin_amd64.tar.gz"
+      sha256 "8ec4376ed86c31fce2e782dbcefa28990ec0900b1a36cdc42a56e99e6a7fecfe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.3/LLMKube_0.11.3_linux_arm64.tar.gz"
-      sha256 "3f2415367e40f940dd319d59c573867600139f599fcb88bcb559eb2bf843de77"
+      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.4/LLMKube_0.11.4_linux_arm64.tar.gz"
+      sha256 "7e12c7ce6416dd678bbf5babbf559610a6500638e22bd146c54f41943aa16273"
     end
     on_intel do
-      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.3/LLMKube_0.11.3_linux_amd64.tar.gz"
-      sha256 "8ce0f36158e2950da71bd242ca5765669093f278908691da84feca7fc95d8a02"
+      url "https://github.com/defilantech/LLMKube/releases/download/v0.11.4/LLMKube_0.11.4_linux_amd64.tar.gz"
+      sha256 "1f20b3a89d2dff95ac4ff70f4b9cd0bee3efc383bf751ae641fe750903f24d37"
     end
   end
 
