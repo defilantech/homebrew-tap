@@ -16,15 +16,15 @@ cask "llmkube-metal-agent" do
         "~/Library/Logs/llmkube",
       ]
 
-  version "0.11.4"
+  version "0.11.5"
 
   on_macos do
     on_arm do
-      sha256 "45fe5a2195a25a420ada3de5766410b3939208e5e3d1c09c6d10842ade785c32"
+      sha256 "ab50a87678569bfef733bdaaab4086e9682a0afd2ef00ae5509ed56bfe6c8665"
       url "https://github.com/defilantech/LLMKube/releases/download/v#{version}/LLMKube-metal-agent_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2f557c6d95eda4c137ac872492bf2ed846ba79d1203efe4561ac1cd633f627be"
+      sha256 "1f3b669ebf7c679d871068443131aa495bc62b898404c976c1f2e1966cf74666"
       url "https://github.com/defilantech/LLMKube/releases/download/v#{version}/LLMKube-metal-agent_#{version}_darwin_amd64.tar.gz"
     end
   end
