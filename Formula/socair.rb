@@ -1,28 +1,28 @@
 class Socair < Formula
   desc "Signed assurance attestations for open-weight AI models"
   homepage "https://socair.ai"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/defilantech/socair/releases/download/v0.1.0/socair_0.1.0_darwin_arm64"
-      sha256 "a183ce13837abbc51fb975d60000e14193846d656321d80b4228c84066b116a6"
+      url "https://github.com/defilantech/socair/releases/download/v0.1.1/socair_0.1.1_darwin_arm64"
+      sha256 "f7fc8f0f6663cf1a48d0b4367cd012e497bdec529163905e710f50b1f49be261"
     end
     on_intel do
-      url "https://github.com/defilantech/socair/releases/download/v0.1.0/socair_0.1.0_darwin_amd64"
-      sha256 "1aecd08373305647be102378ecbd790c13c630957dd05d5e28c61bf7429cc918"
+      url "https://github.com/defilantech/socair/releases/download/v0.1.1/socair_0.1.1_darwin_amd64"
+      sha256 "56da4e1fd58f73e907fd2fed49a93451132400742971e56b5a281f6524ec7447"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/defilantech/socair/releases/download/v0.1.0/socair_0.1.0_linux_arm64"
-      sha256 "f3a3bd1ddc8b8f5558cb494e2d68ec405cfb8708732a8118866964836dd31655"
+      url "https://github.com/defilantech/socair/releases/download/v0.1.1/socair_0.1.1_linux_arm64"
+      sha256 "3a012e3a5877b760e9f11b439d3b9751388738ad7fec9fe2fe37c5860ddafe5a"
     end
     on_intel do
-      url "https://github.com/defilantech/socair/releases/download/v0.1.0/socair_0.1.0_linux_amd64"
-      sha256 "d5ed0f96756004fee7a16ae3111db8f0147eadb960b5e1c88a8d5f0aaf8f5084"
+      url "https://github.com/defilantech/socair/releases/download/v0.1.1/socair_0.1.1_linux_amd64"
+      sha256 "dbf8d0cc8c36d9f21c4daa6be6fdd090735ec643a16c5c503d20e13e5487fcf6"
     end
   end
 
